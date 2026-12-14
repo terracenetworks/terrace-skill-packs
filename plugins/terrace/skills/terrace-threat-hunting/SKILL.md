@@ -157,7 +157,7 @@ the member set at the edge and closing the 41 related tickets as one operation."
 ## Recording and feedback
 
 - **In a Terrace POC** (`./terrace-poc/profile.json` exists): append one `pivot` entry per seed
-  with the `poc-ledger` skill, passing every `query_id` behind it. `poc.py kinds` lists the fields.
+  with the `poc-ledger` skill, passing every `query_id` behind it. That skill lists the fields.
   Record counts you measured; leave a field out when you did not measure it.
 - **Anywhere:** when a hunt paid off, or led nowhere, send the `query_ids` to the Terrace
   `feedback` tool with a rating and a line saying which axis it was. That is how the data and

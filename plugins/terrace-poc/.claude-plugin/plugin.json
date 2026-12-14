@@ -1,7 +1,7 @@
 {
   "name": "terrace-poc",
   "displayName": "Terrace POC",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Run a Terrace Networks proof of concept: connect to Terrace, learn your tools, follow the day plan, and record and report the KPIs in a local ledger.",
   "author": {
     "name": "Terrace Networks",
@@ -9,7 +9,10 @@
   },
   "homepage": "https://github.com/terracenetworks/terrace-skill-packs",
   "repository": "https://github.com/terracenetworks/terrace-skill-packs",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://docs.terracenetworks.com/integrations/mcp/",
   "privacyPolicyUrl": "https://www.terracenetworks.com/legal/privacy/",
+  "termsOfServiceUrl": "https://www.terracenetworks.com/legal/terms/",
   "license": "Apache-2.0",
   "keywords": [
     "security",

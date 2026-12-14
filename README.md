@@ -12,7 +12,7 @@ Nothing here is specific to your company. Anything about your account (for a POC
 playbooks, scope and KPIs) comes from Terrace over its MCP server after you sign in, and what the
 skills find or record stays in your own environment.
 
-Version 0.2.0.
+Version 0.2.1.
 
 ## Install
 

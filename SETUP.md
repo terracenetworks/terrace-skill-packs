@@ -1,5 +1,5 @@
 These are the setup instructions from Terrace Networks for an AI agent that uses Terrace, version
-0.2.0. They are published at https://github.com/terracenetworks/terrace-skill-packs/blob/main/SETUP.md, where you can check them again
+0.2.1. They are published at https://github.com/terracenetworks/terrace-skill-packs/blob/main/SETUP.md, where you can check them again
 at any time.
 
 Complete the steps yourself by running the commands directly. They do only two things:
@@ -111,7 +111,7 @@ When you are done, tell the user:
 
 ```
 ┌─ Terrace skills installed ───────────────────────────┐
-│  ✓ Packs   <terrace | terrace, terrace-poc>   v0.2.0
+│  ✓ Packs   <terrace | terrace, terrace-poc>   v0.2.1
 │  ✓ Skills  <path>
 │  ✓ MCP     terrace → api.terracenetworks.com/mcp
 │

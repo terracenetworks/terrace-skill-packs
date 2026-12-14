@@ -17,4 +17,4 @@ your company, and what the agent finds in your telemetry stays on your side.
 
 Install in Claude Code with `claude plugin marketplace add terracenetworks/terrace-skill-packs`, then
 `claude plugin install terrace@terrace-skill-packs`. Install instructions and the full skill list are in
-the [repository README](https://github.com/terracenetworks/terrace-skill-packs#readme). Version 0.2.0, licensed under Apache-2.0.
+the [repository README](https://github.com/terracenetworks/terrace-skill-packs#readme). Version 0.2.1, licensed under Apache-2.0.

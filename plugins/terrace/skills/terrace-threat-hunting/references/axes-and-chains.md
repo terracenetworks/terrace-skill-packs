@@ -22,8 +22,7 @@ call, so page it; and `explore_sources` returns facet counts for its filter set,
 cheap way to ask "how much matches this?" without listing it.
 
 Payload indicators (a dropper URL, a callback host, a user agent) are not yet searchable across
-sources. A `handler_metadata_value` lookup is (planned). Until then, confirm a shared payload with
-`pcap_query` on content, when the account has `mcp:pcap`.
+sources. Confirm a shared payload with `pcap_query` on content, when the account has `mcp:pcap`.
 
 ## Choosing the chain
 
