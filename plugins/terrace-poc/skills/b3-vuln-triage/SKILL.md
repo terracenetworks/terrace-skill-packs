@@ -1,6 +1,6 @@
 ---
 name: b3-vuln-triage
-description: Terrace POC playbook B3 (software vendor early warning). The measurement layer over terrace-threat-hunting's product-attacks reference: the in-scope products, and the ledger entries for attackers observed, behaviours routed, actions taken and lead over public reports. Use for B3's daily and weekly POC tasks, or when asked what attackers are doing to the customer's product during the POC.
+description: "Terrace POC playbook B3 (software vendor early warning). The measurement layer over terrace-threat-hunting's product-attacks reference: the in-scope products, and the ledger entries for attackers observed, behaviours routed, actions taken and lead over public reports. Use for B3's daily and weekly POC tasks, or when asked what attackers are doing to the customer's product during the POC."
 ---
 
 # B3 · Software vendor early warning

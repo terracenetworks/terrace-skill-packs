@@ -1,6 +1,6 @@
 {
   "name": "terrace",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Hunt and research threats with Terrace Networks from your agent: registers the Terrace MCP server and teaches the agent to pivot from one indicator to the operation behind it, investigate a CVE, measure what is hitting your stack, and write a daily brief, each checked against your own telemetry.",
   "author": {
     "name": "Terrace Networks",

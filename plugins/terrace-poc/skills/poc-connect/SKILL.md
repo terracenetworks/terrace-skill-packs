@@ -1,6 +1,6 @@
 ---
 name: poc-connect
-description: Connect a Terrace proof of concept: fetch the POC profile, prove the data path on the cases Terrace prepared, bind and check the slots this POC needs, and print the Phase 3 evidence. Use when terrace-connect hands over for a POC, when terrace-poc/profile.json is missing, when a slot check fails, or to refresh the profile mid-POC.
+description: "Connect a Terrace proof of concept: fetch the POC profile, prove the data path on the cases Terrace prepared, bind and check the slots this POC needs, and print the Phase 3 evidence. Use when terrace-connect hands over for a POC, when terrace-poc/profile.json is missing, when a slot check fails, or to refresh the profile mid-POC."
 ---
 
 # Connect the POC

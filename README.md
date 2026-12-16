@@ -5,14 +5,14 @@ intelligence. They come in packs, and you install the ones you need:
 
 | pack | for | start with |
 |---|---|---|
-| `terrace` | Any agent that uses Terrace. Registers the Terrace MCP server and holds every skill for working with Terrace: connecting, finding your own data sources, threat hunting, alert triage and reviewing Terrace as a blocking signal. | `terrace-connect` |
+| `terrace` | Any agent that uses Terrace. Registers the Terrace MCP server and holds every skill for working with Terrace: connecting, finding your own data sources, threat hunting, alert triage, reviewing Terrace as a blocking signal, and the REST API. | `terrace-connect` |
 | `terrace-poc` | A Terrace proof of concept (POC). Adds measurement to the skills in `terrace`: a plan for each of the 30 days and a ledger of the KPIs you agreed with Terrace. It holds no capability of its own, so everything you use in a POC is still there afterwards. Includes `terrace`. | `terrace-connect` |
 
 Nothing here is specific to your company. Anything about your account (for a POC: its dates,
 playbooks, scope and KPIs) comes from Terrace over its MCP server after you sign in, and what the
 skills find or record stays in your own environment.
 
-Version 0.2.1.
+Version 0.3.0.
 
 ## Install
 
@@ -53,6 +53,8 @@ plugins/terrace/skills/
                           exposure, attacks on products you build, alerts on your own ranges, daily brief
   terrace-alert-triage    triage an alert with Terrace evidence about its source
   terrace-block-review    review a Terrace feed as a blocking signal in a WAF, firewall or IPS
+  terrace-api             the REST API with an API key: blocklists, indicator feeds, Sigma rules and
+                          STIX/TAXII, or when the MCP server cannot be connected
 
 plugins/terrace-poc/skills/
   poc-connect           fetch the POC profile, check known cases, bind the slots the POC needs

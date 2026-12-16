@@ -1,6 +1,6 @@
 ---
 name: terrace-block-review
-description: Review how a Terrace feed performs as a blocking signal in a WAF, firewall or IPS: which of yesterday's traffic sources the feed lists, what it would have blocked that existing controls missed, whether sampled blocks were right, and the evidence a person needs to decide how much weight Terrace gets. Use when Terrace feeds an enforcement point or is being evaluated for one, for a daily or weekly review of blocked and flagged traffic, when a false block is reported, or when someone asks whether Terrace should get more weight.
+description: "Review how a Terrace feed performs as a blocking signal in a WAF, firewall or IPS: which of yesterday's traffic sources the feed lists, what it would have blocked that existing controls missed, whether sampled blocks were right, and the evidence a person needs to decide how much weight Terrace gets. Use when Terrace feeds an enforcement point or is being evaluated for one, for a daily or weekly review of blocked and flagged traffic, when a false block is reported, or when someone asks whether Terrace should get more weight."
 ---
 
 # Reviewing Terrace as a blocking signal

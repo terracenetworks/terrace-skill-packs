@@ -10,4 +10,4 @@ after you sign in, and everything the skills record stays in `./terrace-poc/` on
 
 Install in Claude Code with `claude plugin marketplace add terracenetworks/terrace-skill-packs`, then
 `claude plugin install terrace-poc@terrace-skill-packs` (which also installs `terrace`), and start with the `terrace-connect` skill. Install instructions and the full skill list are in the
-[repository README](https://github.com/terracenetworks/terrace-skill-packs#readme). Version 0.2.1, licensed under Apache-2.0.
+[repository README](https://github.com/terracenetworks/terrace-skill-packs#readme). Version 0.3.0, licensed under Apache-2.0.

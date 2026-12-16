@@ -1,6 +1,6 @@
 ---
 name: terrace-alert-triage
-description: Triage a security alert with first-hand Terrace evidence about its source: what the address does elsewhere, the operation it belongs to, and whether that operation reached this organisation, written as a short evidence summary beside a proposed action. Use when triaging an alert or an alert queue that carries external source IPs, when an analyst asks "what does Terrace know about this alert?", and when recording an analyst's rating of Terrace evidence.
+description: "Triage a security alert with first-hand Terrace evidence about its source: what the address does elsewhere, the operation it belongs to, and whether that operation reached this organisation, written as a short evidence summary beside a proposed action. Use when triaging an alert or an alert queue that carries external source IPs, when an analyst asks \"what does Terrace know about this alert?\", and when recording an analyst's rating of Terrace evidence."
 ---
 
 # Alert triage with Terrace evidence

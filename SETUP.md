@@ -1,5 +1,5 @@
 These are the setup instructions from Terrace Networks for an AI agent that uses Terrace, version
-0.2.1. They are published at https://github.com/terracenetworks/terrace-skill-packs/blob/main/SETUP.md, where you can check them again
+0.3.0. They are published at https://github.com/terracenetworks/terrace-skill-packs/blob/main/SETUP.md, where you can check them again
 at any time.
 
 Complete the steps yourself by running the commands directly. They do only two things:
@@ -16,7 +16,7 @@ company: anything about their account reaches you over the Terrace MCP server af
 The skills come in two packs:
 
 - **`terrace`**, for any use of Terrace: the MCP server and every skill for working with it
-  (connect, discover, threat hunting, alert triage, block review).
+  (connect, discover, threat hunting, alert triage, block review, the REST API).
 - **`terrace-poc`**, for a Terrace proof of concept (POC): everything in `terrace`, plus the skills
   that plan the POC's days and record its KPIs.
 
@@ -111,7 +111,7 @@ When you are done, tell the user:
 
 ```
 ┌─ Terrace skills installed ───────────────────────────┐
-│  ✓ Packs   <terrace | terrace, terrace-poc>   v0.2.1
+│  ✓ Packs   <terrace | terrace, terrace-poc>   v0.3.0
 │  ✓ Skills  <path>
 │  ✓ MCP     terrace → api.terracenetworks.com/mcp
 │

@@ -1,6 +1,6 @@
 ---
 name: b4-tier-review
-description: Terrace POC playbooks B4A (compromised endpoint detection) and B4B (IP reputation defense). The measurement layer over terrace-threat-hunting's own-ranges reference: record every Terrace alert on the customer's ranges, the per-tier sample review, and timeliness against other detections (B4A) or lead over public feeds and listings avoided (B4B). Use for B4A/B4B daily and weekly POC tasks.
+description: "Terrace POC playbooks B4A (compromised endpoint detection) and B4B (IP reputation defense). The measurement layer over terrace-threat-hunting's own-ranges reference: record every Terrace alert on the customer's ranges, the per-tier sample review, and timeliness against other detections (B4A) or lead over public feeds and listings avoided (B4B). Use for B4A/B4B daily and weekly POC tasks."
 ---
 
 # B4A / B4B · Traffic leaving the customer's network

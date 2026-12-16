@@ -1,6 +1,6 @@
 ---
 name: b1-triage-evidence
-description: Terrace POC playbook B1 (AI SOC evidence). The measurement layer over terrace-alert-triage: which in-scope alerts get Terrace evidence and which are the comparison group, and the ledger entries the B1 KPIs need (evidence, ratings, decisions, blocks, block outcomes, false positives). Use when triaging an in-scope alert during a B1 POC, or for B1's daily and weekly POC tasks.
+description: "Terrace POC playbook B1 (AI SOC evidence). The measurement layer over terrace-alert-triage: which in-scope alerts get Terrace evidence and which are the comparison group, and the ledger entries the B1 KPIs need (evidence, ratings, decisions, blocks, block outcomes, false positives). Use when triaging an in-scope alert during a B1 POC, or for B1's daily and weekly POC tasks."
 ---
 
 # B1 · AI SOC evidence

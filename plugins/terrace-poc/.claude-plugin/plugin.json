@@ -1,7 +1,7 @@
 {
   "name": "terrace-poc",
   "displayName": "Terrace POC",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Run a Terrace Networks proof of concept: connect to Terrace, learn your tools, follow the day plan, and record and report the KPIs in a local ledger.",
   "author": {
     "name": "Terrace Networks",

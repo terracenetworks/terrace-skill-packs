@@ -1,6 +1,6 @@
 ---
 name: b2-blocked-review
-description: Terrace POC playbook B2 (automated blocking). The measurement layer over terrace-block-review: the POC's stages and named approver, the daily traffic record, the weekly sample review on a one-week lag, false-block logging, and the evidence pack for a human-approved step up in Terrace's weight. Use for B2's daily and weekly POC tasks, or when someone asks whether Terrace should get more weight during the POC.
+description: "Terrace POC playbook B2 (automated blocking). The measurement layer over terrace-block-review: the POC's stages and named approver, the daily traffic record, the weekly sample review on a one-week lag, false-block logging, and the evidence pack for a human-approved step up in Terrace's weight. Use for B2's daily and weekly POC tasks, or when someone asks whether Terrace should get more weight during the POC."
 ---
 
 # B2 · Automated blocking
